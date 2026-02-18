@@ -331,14 +331,15 @@ git config --list
 ```
 
 ### Common Mistakes I've Made
-1. [Add your own learning experiences here]
-2. 
-3. 
+1. followed wrong steps when creating pull request
+2. Less of practice
+
 
 ### Helpful Tips I've Discovered
 1. Always run `git status` before committing
 2. Write descriptive commit messages
-3. [Add your own tips here]
+3. I tried many times to finish this task. Never give up. Keep trying, and success will come.
+4. More practice git commands
 
 ---
 
