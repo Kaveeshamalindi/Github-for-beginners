@@ -264,6 +264,12 @@ git config --global init.defaultBranch main
 # Set default editor
 git config --global core.editor "code --wait"
 
+# View global username configuration
+git config --global user.name
+
+# View global email configuration
+git config --global user.email
+
 # View all global configuration
 git config --global --list
 ```
